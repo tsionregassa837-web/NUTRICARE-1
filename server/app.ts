@@ -40,6 +40,7 @@ const profileSchema = z.object({
 
 export function createApp(store: Store) {
   const app = express();
+  app.set('trust proxy', 1);
   app.disable('x-powered-by');
 
   // In production, same-origin hosting does not need CORS. If a separate
