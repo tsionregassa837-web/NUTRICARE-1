@@ -1,3 +1,14 @@
+---
+title: NutriCare
+emoji: 🥗
+colorFrom: green
+colorTo: yellow
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
+
 # NutriCare: AI-Based Nutrition Advisor
 
 React + TypeScript (Vite) frontend, Express + TypeScript backend, JSON-file storage, Google Gemini for AI features.
